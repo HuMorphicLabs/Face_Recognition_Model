@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+
+# Python cache / temporary files
+*.log
+*.tmp
+
+# Face embeddings / personal biometric data
+*.pt
+*.pth
+*.pkl
+*.pickle
+
+# Database files / local data
+*.db
+*.sqlite
+*.sqlite3
+
+# OS files
+desktop.ini
+Thumbs.db
+
+# Local XerXes database and biometric data
+Database/
